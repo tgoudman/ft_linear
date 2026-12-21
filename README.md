@@ -39,3 +39,7 @@ where:
     - $m$ is the number of samples
     - $\hat{y}$ is the predicted value
     - $y$ is the actual value
+    
+# Calcul des gradients
+gradient_θ0 = (1/m) × Σ(prédiction - prix_réel)
+gradient_θ1 = (1/m) × Σ((prédiction - prix_réel) × kilométrage)

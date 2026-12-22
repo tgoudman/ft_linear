@@ -40,6 +40,10 @@ where:
     - $\hat{y}$ is the predicted value
     - $y$ is the actual value
     
-# Calcul des gradients
+### Calcul des gradients
 gradient_θ0 = (1/m) × Σ(prédiction - prix_réel)
 gradient_θ1 = (1/m) × Σ((prédiction - prix_réel) × kilométrage)
+
+### SOURCES
+
+https://www.youtube.com/watch?v=rcl_YRyoLIY
